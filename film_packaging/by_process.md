@@ -37,6 +37,7 @@ Total scans :
 - [[BW] Agfa APX 200 (ref: 9165)](#bw-agfa-apx-200-ref-9165)
 - [[BW] Agfa APX 400 (ref: 379a)](#bw-agfa-apx-400-ref-379a)
 - [[BW] Agfa Agfapan  APX 25 (ref: 805f)](#bw-agfa-agfapan-apx-25-ref-805f)
+- [[BW] Agfa Agfapan APX 100 (ref: 8534)](#bw-agfa-agfapan-apx-100-ref-8534)
 - [[BW] Agfa Agfapan APX 100 (ref: e271)](#bw-agfa-agfapan-apx-100-ref-e271)
 - [[BW] Agfa Agfapan APX 25 (ref: ce22)](#bw-agfa-agfapan-apx-25-ref-ce22)
 - [[BW] Agfa Agfapan APX 25 (ref: 5a92)](#bw-agfa-agfapan-apx-25-ref-5a92)
@@ -57,6 +58,7 @@ Total scans :
 - [[BW] Agfa Isopan ISS Rapid (ref: 3aee)](#bw-agfa-isopan-iss-rapid-ref-3aee)
 - [[BW] Agfa Isopan Portrait (ref: b974)](#bw-agfa-isopan-portrait-ref-b974)
 - [[BW] Agfa Isopan Portrait (ref: 19b5)](#bw-agfa-isopan-portrait-ref-19b5)
+- [[BW] Agfa Isopan Super Special Film (ref: aac6)](#bw-agfa-isopan-super-special-film-ref-aac6)
 - [[BW] Agfa Plaques Chromo Isolar (ref: 2c8a)](#bw-agfa-plaques-chromo-isolar-ref-2c8a)
 - [[BW] Agfa Trockenplatten (ref: 0937)](#bw-agfa-trockenplatten-ref-0937)
 - [[BW] Agfa Trockenplatten (ref: 41a8)](#bw-agfa-trockenplatten-ref-41a8)
@@ -158,6 +160,7 @@ Total scans :
 - [[BW] Kentmere PAN 400 (ref: d223)](#bw-kentmere-pan-400-ref-d223)
 - [[BW] Kentmere PAN 400 (ref: 827e)](#bw-kentmere-pan-400-ref-827e)
 - [[BW] Kentmere PAN 400 (ref: a327)](#bw-kentmere-pan-400-ref-a327)
+- [[BW] Kodak BG-4 (ref: 2909)](#bw-kodak-bg-4-ref-2909)
 - [[BW] Kodak Eastman Tri-X Reversal Film 7278 (ref: 8468)](#bw-kodak-eastman-tri-x-reversal-film-7278-ref-8468)
 - [[BW] Kodak Ektagraphic HC Slide Film (ref: d2a2)](#bw-kodak-ektagraphic-hc-slide-film-ref-d2a2)
 - [[BW] Kodak Ektapan 100 (ref: aae1)](#bw-kodak-ektapan-100-ref-aae1)
@@ -196,6 +199,7 @@ Total scans :
 - [[BW] Kodak T-MAX 100 (ref: 3aab)](#bw-kodak-t-max-100-ref-3aab)
 - [[BW] Kodak T-MAX 400 (ref: a34d)](#bw-kodak-t-max-400-ref-a34d)
 - [[BW] Kodak T-MAX 400 (ref: 0a2e)](#bw-kodak-t-max-400-ref-0a2e)
+- [[BW] Kodak T-MAX 400 Pro (ref: e9cd)](#bw-kodak-t-max-400-pro-ref-e9cd)
 - [[BW] Kodak T-MAX P3200 (ref: 1dff)](#bw-kodak-t-max-p3200-ref-1dff)
 - [[BW] Kodak T-MAX P3200 (ref: 521a)](#bw-kodak-t-max-p3200-ref-521a)
 - [[BW] Kodak T-MAX P3200 (ref: 43a2)](#bw-kodak-t-max-p3200-ref-43a2)
@@ -377,6 +381,7 @@ Total scans :
 - [[C-41] Fujifilm Fujicolor HR100 (ref: 2335)](#c-41-fujifilm-fujicolor-hr100-ref-2335)
 - [[C-41] Fujifilm Fujicolor NPL 160 (ref: d10b)](#c-41-fujifilm-fujicolor-npl-160-ref-d10b)
 - [[C-41] Fujifilm Fujicolor NPS 160 (ref: 5e85)](#c-41-fujifilm-fujicolor-nps-160-ref-5e85)
+- [[C-41] Fujifilm Fujicolor Natura 1600 (ref: 9082)](#c-41-fujifilm-fujicolor-natura-1600-ref-9082)
 - [[C-41] Fujifilm Fujicolor Natura 1600 (ref: 2e06)](#c-41-fujifilm-fujicolor-natura-1600-ref-2e06)
 - [[C-41] Fujifilm Fujicolor Natura 1600 (ref: 52aa)](#c-41-fujifilm-fujicolor-natura-1600-ref-52aa)
 - [[C-41] Fujifilm Fujicolor Natura 1600 (ref: c8ed)](#c-41-fujifilm-fujicolor-natura-1600-ref-c8ed)
@@ -470,6 +475,7 @@ Total scans :
 - [[C-41] Kodak Ektacolor Pro 400 (ref: 36c6)](#c-41-kodak-ektacolor-pro-400-ref-36c6)
 - [[C-41] Kodak Ektacolor Pro 800 (ref: 4239)](#c-41-kodak-ektacolor-pro-800-ref-4239)
 - [[C-41] Kodak Ektacolor Pro Gold (ref: c3f8)](#c-41-kodak-ektacolor-pro-gold-ref-c3f8)
+- [[C-41] Kodak Ektacolor Pro Gold 1000 (ref: 1856)](#c-41-kodak-ektacolor-pro-gold-1000-ref-1856)
 - [[C-41] Kodak Ektar 100 (ref: 4631)](#c-41-kodak-ektar-100-ref-4631)
 - [[C-41] Kodak Ektar 100 (ref: 95ec)](#c-41-kodak-ektar-100-ref-95ec)
 - [[C-41] Kodak Ektar 100 (ref: 3498)](#c-41-kodak-ektar-100-ref-3498)
@@ -505,6 +511,7 @@ Total scans :
 - [[C-41] Kodak Kodacolor Gold 400 (ref: 473d)](#c-41-kodak-kodacolor-gold-400-ref-473d)
 - [[C-41] Kodak Kodacolor II (ref: f435)](#c-41-kodak-kodacolor-ii-ref-f435)
 - [[C-41] Kodak Kodacolor II (ref: c326)](#c-41-kodak-kodacolor-ii-ref-c326)
+- [[C-41] Kodak Kodacolor II (ref: 5c45)](#c-41-kodak-kodacolor-ii-ref-5c45)
 - [[C-41] Kodak Kodacolor II (ref: b19e)](#c-41-kodak-kodacolor-ii-ref-b19e)
 - [[C-41] Kodak Kodacolor II (ref: 7310)](#c-41-kodak-kodacolor-ii-ref-7310)
 - [[C-41] Kodak Kodacolor II (ref: 8dcf)](#c-41-kodak-kodacolor-ii-ref-8dcf)
@@ -541,6 +548,7 @@ Total scans :
 - [[C-41] Kodak Ultramax 400 (ref: 7b56)](#c-41-kodak-ultramax-400-ref-7b56)
 - [[C-41] Kodak Vericolor 400 (ref: d8e3)](#c-41-kodak-vericolor-400-ref-d8e3)
 - [[C-41] Kodak Vericolor 400 Plus (ref: bd88)](#c-41-kodak-vericolor-400-plus-ref-bd88)
+- [[C-41] Kodak Vericolor II 4108 (ref: fba0)](#c-41-kodak-vericolor-ii-4108-ref-fba0)
 - [[C-41] Kodak Vericolor III (ref: 4b3e)](#c-41-kodak-vericolor-iii-ref-4b3e)
 - [[C-41] Kodak Värikuvafilmi (ref: f9ff)](#c-41-kodak-värikuvafilmi-ref-f9ff)
 - [[C-41] Konica Centuria 200 (ref: e155)](#c-41-konica-centuria-200-ref-e155)
@@ -550,11 +558,13 @@ Total scans :
 - [[C-41] Konica KonicaColor VX 200 (ref: fe53)](#c-41-konica-konicacolor-vx-200-ref-fe53)
 - [[C-41] Konica SXG 100 (ref: 4096)](#c-41-konica-sxg-100-ref-4096)
 - [[C-41] Konica Sepia Professional (ref: 0b40)](#c-41-konica-sepia-professional-ref-0b40)
+- [[C-41] Konica SuperSR 200 (ref: c3a5)](#c-41-konica-supersr-200-ref-c3a5)
 - [[C-41] Konica VX 100 Super (ref: 90b4)](#c-41-konica-vx-100-super-ref-90b4)
 - [[C-41] Konica VX 200 (ref: 8578)](#c-41-konica-vx-200-ref-8578)
 - [[C-41] Konica Minolta Centuria Super (ref: 95f0)](#c-41-konica-minolta-centuria-super-ref-95f0)
 - [[C-41] Konica Minolta Centuria Super (ref: 9b08)](#c-41-konica-minolta-centuria-super-ref-9b08)
 - [[C-41] Konica Minolta Commercial Color Film (ref: e903)](#c-41-konica-minolta-commercial-color-film-ref-e903)
+- [[C-41] Konica Minolta VX100 Super (ref: e9a4)](#c-41-konica-minolta-vx100-super-ref-e9a4)
 - [[C-41] Lloyds Pharmacy APS Film (ref: c7cf)](#c-41-lloyds-pharmacy-aps-film-ref-c7cf)
 - [[C-41] Lloyds Pharmacy Colour Film (ref: 074c)](#c-41-lloyds-pharmacy-colour-film-ref-074c)
 - [[C-41] Lloyds Pharmacy Colour Film (ref: 77d9)](#c-41-lloyds-pharmacy-colour-film-ref-77d9)
@@ -609,6 +619,8 @@ Total scans :
 - [[C-41] Polaroid High Definition (ref: deb6)](#c-41-polaroid-high-definition-ref-deb6)
 - [[C-41] Polaroid High Definition (ref: aad0)](#c-41-polaroid-high-definition-ref-aad0)
 - [[C-41] Polaroid High Definition (ref: ac7c)](#c-41-polaroid-high-definition-ref-ac7c)
+- [[C-41] Porst Color Super CN (ref: b1ed)](#c-41-porst-color-super-cn-ref-b1ed)
+- [[C-41] Porst Colorfilm N 21 (ref: e8a1)](#c-41-porst-colorfilm-n-21-ref-e8a1)
 - [[C-41] Premium Super XG (ref: 8ccd)](#c-41-premium-super-xg-ref-8ccd)
 - [[C-41] Reflx Lab 320D AHU (ref: 0bd5)](#c-41-reflx-lab-320d-ahu-ref-0bd5)
 - [[C-41] Reflx Lab 400D (ref: 5801)](#c-41-reflx-lab-400d-ref-5801)
@@ -668,8 +680,10 @@ Total scans :
 - [[E-6] Fujifilm Fujichrome Sensia 200 (ref: 3a01)](#e-6-fujifilm-fujichrome-sensia-200-ref-3a01)
 - [[E-6] Fujifilm Fujichrome Velvia (ref: 3182)](#e-6-fujifilm-fujichrome-velvia-ref-3182)
 - [[E-6] Fujifilm Fujichrome Velvia (ref: 1ba8)](#e-6-fujifilm-fujichrome-velvia-ref-1ba8)
+- [[E-6] Fujifilm Fujichrome Velvia 100 (ref: ad14)](#e-6-fujifilm-fujichrome-velvia-100-ref-ad14)
 - [[E-6] Fujifilm Fujichrome Velvia 100F (ref: f7fb)](#e-6-fujifilm-fujichrome-velvia-100f-ref-f7fb)
 - [[E-6] Fujifilm Fujichrome Velvia 100F (ref: 32d4)](#e-6-fujifilm-fujichrome-velvia-100f-ref-32d4)
+- [[E-6] Fujifilm Fujichrome Velvia 50 (ref: a73a)](#e-6-fujifilm-fujichrome-velvia-50-ref-a73a)
 - [[E-6] Fujifilm Provia 100F (ref: 5c1e)](#e-6-fujifilm-provia-100f-ref-5c1e)
 - [[E-6] Fujifilm Velvia 50 (ref: 9678)](#e-6-fujifilm-velvia-50-ref-9678)
 - [[E-6] Hazenfilm Sorolla Chrome (ref: 889f)](#e-6-hazenfilm-sorolla-chrome-ref-889f)
@@ -763,6 +777,7 @@ Total scans :
 - [[Instant] Polaroid 690 (ref: bd98)](#instant-polaroid-690-ref-bd98)
 - [[Instant] Polaroid 87 (ref: 62ef)](#instant-polaroid-87-ref-62ef)
 - [[Instant] Polaroid 990 (ref: e3bc)](#instant-polaroid-990-ref-e3bc)
+- [[Instant] Polaroid B&W 600 Film (ref: e099)](#instant-polaroid-b-w-600-film-ref-e099)
 - [[Instant] Polaroid B&W i-Type Film (ref: 963a)](#instant-polaroid-b-w-i-type-film-ref-963a)
 - [[Instant] Polaroid Color 600 Film (ref: e12f)](#instant-polaroid-color-600-film-ref-e12f)
 - [[Instant] Polaroid Color 600 Film Round Frame (ref: d985)](#instant-polaroid-color-600-film-round-frame-ref-d985)
@@ -839,6 +854,7 @@ Total scans :
 - [[Unknown] Svema DS-4 (ref: 7387)](#unknown-svema-ds-4-ref-7387)
 - [[Unknown] Svema DS-5M (ref: aa87)](#unknown-svema-ds-5m-ref-aa87)
 - [[Unknown] Triple-Print Film Labs Color Negative Film (ref: 88e6)](#unknown-triple-print-film-labs-color-negative-film-ref-88e6)
+- [[Unknown] Trojka PNK (ref: 5d96)](#unknown-trojka-pnk-ref-5d96)
 
 
 -----
@@ -1179,6 +1195,27 @@ UUID  : 4ef7e8e28d2c4c589d24d9e12135805f
 	<img src="./lowres/00198_001.jpg" alt="Agfa Agfapan  APX 25 35mm film box inside" loading="lazy" width="420" height="500">
 </a>
 
+#### [BW] Agfa Agfapan APX 100 (ref: 8534)
+
+```
+Format: 120          |  Process : BW      
+ISO   : 100          |  Expiry  : 2004-01 
+Type  : Single Pack  |  Quantity: N/A     
+Added : 2026-12-03   |  Author  : DaFujiDude
+UUID  : e0f96a32293f4ffe8072a063f78e8534
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00824_000.jpg" target="_blank">
+	<img src="./lowres/00824_000.jpg" alt="Agfa Agfapan APX 100 120 film box outside" loading="lazy" width="500" height="426">
+</a>
+
+
+`UUID: f81da8d22ae4436da3c04c607d440230`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00824_001.jpg" target="_blank">
+	<img src="./lowres/00824_001.jpg" alt="Agfa Agfapan APX 100 120 film box inside" loading="lazy" width="500" height="430">
+</a>
+
 #### [BW] Agfa Agfapan APX 100 (ref: e271)
 
 ```
@@ -1499,6 +1536,20 @@ UUID  : 08e940883895476d8de94bc5137419b5
 
 <a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00456_000.jpg" target="_blank">
 	<img src="./lowres/00456_000.jpg" alt="Agfa Isopan Portrait 12x16.5cm film box outside" loading="lazy" width="500" height="365">
+</a>
+
+#### [BW] Agfa Isopan Super Special Film (ref: aac6)
+
+```
+Format: 120          |  Process : BW      
+ISO   : 100          |  Expiry  : 1958-07 
+Type  : Refill       |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Luci 101
+UUID  : ef594441d5a042b69bea024e784faac6
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00837_000.jpg" target="_blank">
+	<img src="./lowres/00837_000.jpg" alt="Agfa Isopan Super Special Film 120 film box outside" loading="lazy" width="500" height="376">
 </a>
 
 #### [BW] Agfa Plaques Chromo Isolar (ref: 2c8a)
@@ -3505,6 +3556,21 @@ UUID  : 58f2bea3a3204a1dafebf2881d99a327
 	<img src="./lowres/00145_001.jpg" alt="Kentmere PAN 400 35mm film box inside" loading="lazy" width="438" height="500">
 </a>
 
+#### [BW] Kodak BG-4 (ref: 2909)
+
+```
+Format: 6.5x9cm      |  Process : BW      
+ISO   : Unknown      |  Expiry  : Unknown 
+Type  : Single Pack  |  Quantity: 100 sheets
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 68a0a6b684204c00879b66f84c692909
+Notes : Photographic paper
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00827_000.jpg" target="_blank">
+	<img src="./lowres/00827_000.jpg" alt="Kodak BG-4 6.5x9cm film box outside" loading="lazy" width="500" height="384">
+</a>
+
 #### [BW] Kodak Eastman Tri-X Reversal Film 7278 (ref: 8468)
 
 ```
@@ -4198,6 +4264,41 @@ UUID  : 9e8ce3c9962b416abe196c890efc0a2e
 
 <a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00634_001.jpg" target="_blank">
 	<img src="./lowres/00634_001.jpg" alt="Kodak T-MAX 400 35mm film box inside" loading="lazy" width="398" height="500">
+</a>
+
+#### [BW] Kodak T-MAX 400 Pro (ref: e9cd)
+
+```
+Format: 35mm         |  Process : BW      
+ISO   : 400          |  Expiry  : 2004-06 
+Type  : Refill       |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 108bba22b22644f19801620e7802e9cd
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00829_000.jpg" target="_blank">
+	<img src="./lowres/00829_000.jpg" alt="Kodak T-MAX 400 Pro 35mm film box outside" loading="lazy" width="410" height="499">
+</a>
+
+
+`UUID: 3fbde3dabe78417191c30372c4a88d36`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00829_001.jpg" target="_blank">
+	<img src="./lowres/00829_001.jpg" alt="Kodak T-MAX 400 Pro 35mm film box inside" loading="lazy" width="414" height="499">
+</a>
+
+
+`UUID: bc45c87c84534bc29b5ee585c66f97c5`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00829_002.jpg" target="_blank">
+	<img src="./lowres/00829_002.jpg" alt="Kodak T-MAX 400 Pro 35mm film cartridge" loading="lazy" width="493" height="500">
+</a>
+
+
+`UUID: c76ede1cadd147af9c484e480d0237f8`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00829_003.jpg" target="_blank">
+	<img src="./lowres/00829_003.jpg" alt="Kodak T-MAX 400 Pro 35mm film cartridge" loading="lazy" width="500" height="500">
 </a>
 
 #### [BW] Kodak T-MAX P3200 (ref: 1dff)
@@ -7607,6 +7708,20 @@ UUID  : 576142521c2f4fe5abc387032bcc5e85
 	<img src="./lowres/00053_001.jpg" alt="Fujifilm Fujicolor NPS 160 35mm film box inside" loading="lazy" width="449" height="500">
 </a>
 
+#### [C-41] Fujifilm Fujicolor Natura 1600 (ref: 9082)
+
+```
+Format: 120          |  Process : C-41    
+ISO   : 400          |  Expiry  : 2012-12 
+Type  : Multi-Pack-5 |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 8c4d3a99284b4a41a36b3aaaf00f9082
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00831_000.jpg" target="_blank">
+	<img src="./lowres/00831_000.jpg" alt="Fujifilm Fujicolor Natura 1600 120 film box outside" loading="lazy" width="500" height="236">
+</a>
+
 #### [C-41] Fujifilm Fujicolor Natura 1600 (ref: 2e06)
 
 ```
@@ -9223,6 +9338,35 @@ UUID  : 7456456d09c844c8ab046abd9c17c3f8
 	<img src="./lowres/00027_003.jpg" alt="Kodak Ektacolor Pro Gold 220 film box leaflet" loading="lazy" width="203" height="499">
 </a>
 
+#### [C-41] Kodak Ektacolor Pro Gold 1000 (ref: 1856)
+
+```
+Format: 120          |  Process : C-41    
+ISO   : 1000         |  Expiry  : 1999-10 
+Type  : Single Pack  |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 761b55efbdcd489f9249f8f4bb2f1856
+Notes : GPZ
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00830_000.jpg" target="_blank">
+	<img src="./lowres/00830_000.jpg" alt="Kodak Ektacolor Pro Gold 1000 120 film box outside" loading="lazy" width="500" height="481">
+</a>
+
+
+`UUID: 19d3cd93a2ac4b77ba3984f7dce937cf`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00830_001.jpg" target="_blank">
+	<img src="./lowres/00830_001.jpg" alt="Kodak Ektacolor Pro Gold 1000 120 film box inside" loading="lazy" width="500" height="481">
+</a>
+
+
+`UUID: 12e1c0b1780f4a229a60f563364703af`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00830_002.jpg" target="_blank">
+	<img src="./lowres/00830_002.jpg" alt="Kodak Ektacolor Pro Gold 1000 120 film cartridge" loading="lazy" width="375" height="500">
+</a>
+
 #### [C-41] Kodak Ektar 100 (ref: 4631)
 
 ```
@@ -9809,6 +9953,34 @@ UUID  : db6491a822bb44a183c95744cb26c326
 
 <a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00710_000.jpg" target="_blank">
 	<img src="./lowres/00710_000.jpg" alt="Kodak Kodacolor II 126 film box outside" loading="lazy" width="467" height="500">
+</a>
+
+#### [C-41] Kodak Kodacolor II (ref: 5c45)
+
+```
+Format: 120          |  Process : C-41    
+ISO   : 100          |  Expiry  : 1979-07 
+Type  : Single Pack  |  Quantity: N/A     
+Added : 2026-12-08   |  Author  : Luci 101
+UUID  : 6296c0e85f3148779ef392d73bdd5c45
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00836_000.jpg" target="_blank">
+	<img src="./lowres/00836_000.jpg" alt="Kodak Kodacolor II 120 film box outside" loading="lazy" width="496" height="499">
+</a>
+
+
+`UUID: 8368a17e42be40dfb91e2cbf11feacd0`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00836_001.jpg" target="_blank">
+	<img src="./lowres/00836_001.jpg" alt="Kodak Kodacolor II 120 film box leaflet" loading="lazy" width="218" height="500">
+</a>
+
+
+`UUID: c489b52eebf44b388a0da244217410cc`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00836_002.jpg" target="_blank">
+	<img src="./lowres/00836_002.jpg" alt="Kodak Kodacolor II 120 film box leaflet" loading="lazy" width="218" height="500">
 </a>
 
 #### [C-41] Kodak Kodacolor II (ref: b19e)
@@ -10456,6 +10628,34 @@ UUID  : 8b882b8198ca4aeb8180b8743269bd88
 	<img src="./lowres/00238_003.jpg" alt="Kodak Vericolor 400 Plus 120 film box outside" loading="lazy" width="500" height="341">
 </a>
 
+#### [C-41] Kodak Vericolor II 4108 (ref: fba0)
+
+```
+Format: 9x12cm       |  Process : C-41    
+ISO   : 100          |  Expiry  : 1982-09 
+Type  : Single Pack  |  Quantity: 10 sheets
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 9ac045312bc54a9b9fa93c4b15e1fba0
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00826_000.jpg" target="_blank">
+	<img src="./lowres/00826_000.jpg" alt="Kodak Vericolor II 4108 9x12cm film box outside" loading="lazy" width="401" height="500">
+</a>
+
+
+`UUID: 58a768b6d5984b72b6a68037f6c5b99f`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00826_001.jpg" target="_blank">
+	<img src="./lowres/00826_001.jpg" alt="Kodak Vericolor II 4108 9x12cm film box outside" loading="lazy" width="406" height="500">
+</a>
+
+
+`UUID: f6590119191c4c5cb75e754c77a2c643`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00826_002.jpg" target="_blank">
+	<img src="./lowres/00826_002.jpg" alt="Kodak Vericolor II 4108 9x12cm film box outside" loading="lazy" width="500" height="113">
+</a>
+
 #### [C-41] Kodak Vericolor III (ref: 4b3e)
 
 ```
@@ -10638,6 +10838,48 @@ UUID  : 83467c04e5254b4286b48e5a8e1b0b40
 	<img src="./lowres/00340_000.jpg" alt="Konica Sepia Professional 120 film box outside" loading="lazy" width="500" height="436">
 </a>
 
+#### [C-41] Konica SuperSR 200 (ref: c3a5)
+
+```
+Format: 126          |  Process : C-41    
+ISO   : 200          |  Expiry  : 1994-11 
+Type  : Single Pack  |  Quantity: 24 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 0c712e669bd3441680bae42e002fc3a5
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00825_000.jpg" target="_blank">
+	<img src="./lowres/00825_000.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: f39db08d5f5445238a3d3cc1a150200b`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00825_001.jpg" target="_blank">
+	<img src="./lowres/00825_001.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: 1b0b815b22d24c21bf0f7450e111ffb7`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00825_002.jpg" target="_blank">
+	<img src="./lowres/00825_002.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: 1ccdd0d87e944007bac0dafb4dcccfc2`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00825_003.jpg" target="_blank">
+	<img src="./lowres/00825_003.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: fb3e1fa07e05418c8396f38edc9f1346`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00825_004.jpg" target="_blank">
+	<img src="./lowres/00825_004.jpg" alt="Konica SuperSR 200 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
 #### [C-41] Konica VX 100 Super (ref: 90b4)
 
 ```
@@ -10734,6 +10976,27 @@ UUID  : 0b703dc8e8c74e8b9dd3215fa370e903
 
 <a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00291_000.jpg" target="_blank">
 	<img src="./lowres/00291_000.jpg" alt="Konica Minolta Commercial Color Film 35mm film box outside" loading="lazy" width="451" height="500">
+</a>
+
+#### [C-41] Konica Minolta VX100 Super (ref: e9a4)
+
+```
+Format: 35mm         |  Process : C-41    
+ISO   : 100          |  Expiry  : 2008-02 
+Type  : Single Pack  |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 63bd9d1ea9274fd0bd1fa6649a71e9a4
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00828_000.jpg" target="_blank">
+	<img src="./lowres/00828_000.jpg" alt="Konica Minolta VX100 Super 35mm film box outside" loading="lazy" width="376" height="499">
+</a>
+
+
+`UUID: 10ffd91e572f466c92e51a916fd6612a`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00828_001.jpg" target="_blank">
+	<img src="./lowres/00828_001.jpg" alt="Konica Minolta VX100 Super 35mm film box inside" loading="lazy" width="376" height="499">
 </a>
 
 #### [C-41] Lloyds Pharmacy APS Film (ref: c7cf)
@@ -11687,6 +11950,97 @@ UUID  : f55d7221fceb4391b83cac2360c5ac7c
 
 <a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00643_001.jpg" target="_blank">
 	<img src="./lowres/00643_001.jpg" alt="Polaroid High Definition 35mm film box inside" loading="lazy" width="405" height="500">
+</a>
+
+#### [C-41] Porst Color Super CN (ref: b1ed)
+
+```
+Format: 35mm         |  Process : C-41    
+ISO   : 200          |  Expiry  : 1993-09 
+Type  : Refill       |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : 766bd9289c704b15b30c8d09d5cdb1ed
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00832_000.jpg" target="_blank">
+	<img src="./lowres/00832_000.jpg" alt="Porst Color Super CN 35mm film box outside" loading="lazy" width="412" height="499">
+</a>
+
+
+`UUID: c080ee79c0e540018b7a46e1c6714883`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00832_001.jpg" target="_blank">
+	<img src="./lowres/00832_001.jpg" alt="Porst Color Super CN 35mm film cartridge" loading="lazy" width="500" height="500">
+</a>
+
+#### [C-41] Porst Colorfilm N 21 (ref: e8a1)
+
+```
+Format: 126          |  Process : C-41    
+ISO   : 100          |  Expiry  : 1986-06 
+Type  : Single Pack  |  Quantity: 24 exp  
+Added : 2026-12-08   |  Author  : Kristof Lemp
+UUID  : ea1573c5927445bab1d43a00e7f7e8a1
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00833_000.jpg" target="_blank">
+	<img src="./lowres/00833_000.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="375" height="500">
+</a>
+
+
+`UUID: 6239548075074a94a9ca811ebe9e240b`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00833_001.jpg" target="_blank">
+	<img src="./lowres/00833_001.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="375" height="500">
+</a>
+
+
+`UUID: 1f49692570c24f18837ae53477390a2a`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00833_002.jpg" target="_blank">
+	<img src="./lowres/00833_002.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: 9f4ab003f1db4e769b645a5af2fb86a2`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00833_003.jpg" target="_blank">
+	<img src="./lowres/00833_003.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="500" height="333">
+</a>
+
+
+`UUID: c2808c2a516841e2907449c526dd0e4f`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00833_004.jpg" target="_blank">
+	<img src="./lowres/00833_004.jpg" alt="Porst Colorfilm N 21 126 film box outside" loading="lazy" width="500" height="375">
+</a>
+
+
+`UUID: e0adeebcddaa4d92b6578bc8727cd612`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00833_005.jpg" target="_blank">
+	<img src="./lowres/00833_005.jpg" alt="Porst Colorfilm N 21 126 film box leaflet" loading="lazy" width="254" height="500">
+</a>
+
+
+`UUID: 3c39108503624aa5802c5cf52dfc017a`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00833_006.jpg" target="_blank">
+	<img src="./lowres/00833_006.jpg" alt="Porst Colorfilm N 21 126 film box leaflet" loading="lazy" width="254" height="500">
+</a>
+
+
+`UUID: b48d2f6b617e47d88cb58b15a52c62b9`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00833_007.jpg" target="_blank">
+	<img src="./lowres/00833_007.jpg" alt="Porst Colorfilm N 21 126 film cartridge" loading="lazy" width="500" height="374">
+</a>
+
+
+`UUID: 4ef24df6b3af4a48bd2e48557f5e2314`↓
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00833_008.jpg" target="_blank">
+	<img src="./lowres/00833_008.jpg" alt="Porst Colorfilm N 21 126 film cartridge" loading="lazy" width="500" height="500">
 </a>
 
 #### [C-41] Premium Super XG (ref: 8ccd)
@@ -12918,6 +13272,20 @@ UUID  : 8513abf4476f41c880303c3116ee1ba8
 	<img src="./lowres/00510_000.jpg" alt="Fujifilm Fujichrome Velvia 35mm film box outside" loading="lazy" width="420" height="499">
 </a>
 
+#### [E-6] Fujifilm Fujichrome Velvia 100 (ref: ad14)
+
+```
+Format: 35mm         |  Process : E-6     
+ISO   : 100          |  Expiry  : 2028-06 
+Type  : Single Pack  |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Dialupdude
+UUID  : fbd463c4570c4b91a5a090aea13ead14
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00834_000.jpg" target="_blank">
+	<img src="./lowres/00834_000.jpg" alt="Fujifilm Fujichrome Velvia 100 35mm film box outside" loading="lazy" width="425" height="500">
+</a>
+
 #### [E-6] Fujifilm Fujichrome Velvia 100F (ref: f7fb)
 
 ```
@@ -12944,6 +13312,20 @@ UUID  : ce5c1d786286427ba5633091b06432d4
 
 <a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00056_000.jpg" target="_blank">
 	<img src="./lowres/00056_000.jpg" alt="Fujifilm Fujichrome Velvia 100F 35mm film box outside" loading="lazy" width="425" height="499">
+</a>
+
+#### [E-6] Fujifilm Fujichrome Velvia 50 (ref: a73a)
+
+```
+Format: 35mm         |  Process : E-6     
+ISO   : 50           |  Expiry  : 2028-02 
+Type  : Single Pack  |  Quantity: 36 exp  
+Added : 2026-12-08   |  Author  : Dialupdude
+UUID  : 1974745503d74dcc9b73e13fb4a3a73a
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00835_000.jpg" target="_blank">
+	<img src="./lowres/00835_000.jpg" alt="Fujifilm Fujichrome Velvia 50 35mm film box outside" loading="lazy" width="437" height="500">
 </a>
 
 #### [E-6] Fujifilm Provia 100F (ref: 5c1e)
@@ -14712,6 +15094,20 @@ UUID  : 79f8183905d443aaaab84c6f0944e3bc
 
 <a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00349_003.jpg" target="_blank">
 	<img src="./lowres/00349_003.jpg" alt="Polaroid 990 Instant Integral Film film box inside" loading="lazy" width="484" height="500">
+</a>
+
+#### [Instant] Polaroid B&W 600 Film (ref: e099)
+
+```
+Format: Instant Integral Film|  Process : Instant 
+ISO   : 640          |  Expiry  : 2026-04 
+Type  : Single Pack  |  Quantity: 8 exp   
+Added : 2026-12-02   |  Author  : @plagmann.cth
+UUID  : 825c8b5237d745eba8cd32903f08e099
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00822_000.jpg" target="_blank">
+	<img src="./lowres/00822_000.jpg" alt="Polaroid B&W 600 Film Instant Integral Film film box outside" loading="lazy" width="400" height="500">
 </a>
 
 #### [Instant] Polaroid B&W i-Type Film (ref: 963a)
@@ -16853,6 +17249,20 @@ Notes : Division of Film Corporation of America
 
 <a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00427_002.jpg" target="_blank">
 	<img src="./lowres/00427_002.jpg" alt="Triple-Print Film Labs Color Negative Film 127 film box leaflet" loading="lazy" width="500" height="378">
+</a>
+
+#### [Unknown] Trojka PNK (ref: 5d96)
+
+```
+Format: Disposable Camera|  Process : Unknown 
+ISO   : Unknown      |  Expiry  : Unknown 
+Type  : Single Pack  |  Quantity: Unknown 
+Added : 2026-12-02   |  Author  : @plagmann.cth
+UUID  : cebaa224784f4a53a5a53594280e5d96
+```
+
+<a href="https://raw.githubusercontent.com/LandoNikko/Film-Packaging/master/film_packaging/archive/00823_000.jpg" target="_blank">
+	<img src="./lowres/00823_000.jpg" alt="Trojka PNK Disposable Camera film box outside" loading="lazy" width="400" height="500">
 </a>
 
 ## Want to Contribute?
